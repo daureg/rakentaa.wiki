@@ -13,8 +13,10 @@ So far, [Brackets]( https://github.com/adobe/brackets) is recommended,  with a s
 * Todo
 * Quick Search
 * Reasonable Comments
+
 ### Git
 Up to the developer. [SourceTree](http://www.sourcetreeapp.com/) can be used if a user interface is needed (auto merge and access to the useful functions)
+
 ### Server
 No server needed at this point. As we are to only use JavaScript technologies, we will probably stick to a regular [Apache](http://httpd.apache.org/) server when the game will be put online.
 
