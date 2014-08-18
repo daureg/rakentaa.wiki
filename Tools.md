@@ -1,7 +1,7 @@
 ## IDE
 Preferably a ligth and free IDE specialized in JS.
 So far, [Brackets]( https://github.com/adobe/brackets) is recommended,  with a set of additional useful plugins:
-* Annotate (auto JSDoc)
+* Annotate
 * Brackets Icons
 * Code Outline
 * Code Folding
@@ -11,7 +11,10 @@ So far, [Brackets]( https://github.com/adobe/brackets) is recommended,  with a s
 * Rename JavaScript Identifier
 * Todo
 * Quick Search
+* Reasonable Comments
 
-http://www.pairprogramwith.me/
-
+## Libraries
 http://html5gameengine.com/
+
+## Best practices
+http://www.pairprogramwith.me/
