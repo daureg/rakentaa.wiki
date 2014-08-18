@@ -1,1 +1,1 @@
-Un jeu de hacking.
+Heroes of Minimalist Might & Magic (HMMM)
