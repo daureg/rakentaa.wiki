@@ -2,17 +2,18 @@
 ### IDE
 Preferably a ligth and free IDE specialized in JS.
 So far, [Brackets]( https://github.com/adobe/brackets) is recommended,  with a set of additional useful plugins:
-* Annotate
-* Brackets Icons
+* Annotate (Auto JSDoc)
+* Brackets Icons (for readability)
 * Code Outline
 * Code Folding
-* Interactive Linter
-* JavaScript Globals
-* jsbeautifier
-* Rename JavaScript Identifier
-* Todo
-* Quick Search
-* Reasonable Comments
+* Interactive Linter (hints on errors and line warnings)
+* JavaScript Globals (globals highlighting)
+* jsbeautifier (auto-format with ctrl-shift-b)
+* Rename JavaScript Identifier (refactor with ctrl-r)
+* Todo (lists TODO comments and more)
+* Quick Search (word occurrence highlighting)
+* Reasonable Comments (regular block comments handling)
+* Static Preview (runs the project on a static http server)
 
 ### Git
 Up to the developer. [SourceTree](http://www.sourcetreeapp.com/) can be used if a user interface is needed (auto merge and access to the useful functions)
