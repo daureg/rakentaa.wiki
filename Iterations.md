@@ -9,7 +9,7 @@
   * A single type of unit
   * A single type of structure (base structure - no improvements)
   * A single army per player
-  * PvP only, palyers sharing screens
+  * PvP only, players sharing same screen
 * Implement the basic map where all moves are allowed, with a limited amount of moves per turn.
 * Implement basic combat system where the army with the most units wins the fight.
 * Implement basic win-loss system
