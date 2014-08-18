@@ -26,8 +26,8 @@ As far as we are concerned, this project has no deadline. We will keep on improv
 A new issue shall be created for each new feature/defect, and when a developer is ready to work on it, it shall assign it to himself, allowing the dev to know who is doing what at any time. The integrated GitHub tool will be used for this purpose.
 
 The work done on any issue shall be committed using the following format:
-* **FE\<Number> \<Description>** for features
-* **DE\<Number> \<Description>** for defects
+* **FE\#\<Number> \<Description>** for features
+* **DE\#\<Number> \<Description>** for defects
 
 ## Libraries
 http://html5gameengine.com/
