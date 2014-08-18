@@ -1,1 +1,0 @@
-Heroes of Minimalist Might & Magic (HMMM)
