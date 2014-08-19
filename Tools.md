@@ -38,6 +38,9 @@ http://html5gameengine.com/
 ### Loader
 [Require.js](http://requirejs.org/) will be used to load JS dependencies and to keep the architecture as clear as possible. Please read [the simple API tutorials](http://requirejs.org/docs/api.html) to see how it works.
 
+### UI
+Not needed for now. 
+
 ## Best practices
 ### 
 http://www.pairprogramwith.me/
