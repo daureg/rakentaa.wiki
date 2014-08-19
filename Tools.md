@@ -44,3 +44,9 @@ Not needed for now.
 ## Best practices
 ### 
 http://www.pairprogramwith.me/
+
+Unit testing: there are [many alternatives](http://fr.slideshare.net/andreykucherenko/tdd-for-javascript), for instance [Mocha](http://visionmedia.github.io/mocha/), [Jasmine](http://jasmine.github.io/edge/introduction.html) or [Chai](http://chaijs.com/)
+
+Code documentation: [Docco](http://jashkenas.github.io/docco/) produces nice output
+
+Helper JS libraries: Things like [Sugar](http://sugarjs.com/features), [Underscore](http://underscorejs.org/) [Lo-Dash](http://lodash.com/) and more http://microjs.com/ http://www.jsdb.io/
