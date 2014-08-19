@@ -25,7 +25,14 @@ A static http server might be needed to run the application. Brackets has a plug
 As far as we are concerned, this project has no deadline. We will keep on improving the game until we desire. Project management will therefore be kept to its bare minimum. The integrated GitHub issue tool will be used for this purpose.
 
 ## Libraries
+The following site has been used to choose the 2D rendering library.
 http://html5gameengine.com/
+
+[Phaser](http://phaser.io/) seems to be an interesting one:
+* Uses Pixi.js rendering engine which is said to be the "fastest in town"
+* Works fine on desktop and mobile recent browser
+* [Documentation](http://www.photonstorm.com/phaser/tutorial-making-your-first-phaser-game) and [API](http://docs.phaser.io/) is said to be really good, which is important for any JS framework.
+* Handle sprites, tilemaps, physics, grouping, sound and inputs (as per most engines)
 
 ## Best practices
 ### 
