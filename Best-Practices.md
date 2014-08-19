@@ -11,3 +11,30 @@ The images and icons shall be placed in the /img folder, packaged by usage (ex: 
 
 ## Code structure
 As JS can be quite messy, a strong code structure should be decided now to avoid various issues as we go.
+Use of the Require.js library seem to be a good choice for guaranteeing at least dependency management.
+### Classes
+Easiest way to create a class in JS:
+
+    function Apple (type) {
+        this.type = type;
+        this.color = "red";
+        this.getInfo = function() {
+            return this.color + ' ' + this.type + ' apple';
+        };
+    }
+    var apple = new Apple('macintosh');
+
+Now with Require.js and dependencies (adapted from the Require.js API):
+
+    //my/Apple.js now has some dependencies, a Type and Color module in the same directory as Apple.js
+    define(["./type", "./color "], function(Type, Color) {
+            //return an object to define the "my/Apple" module.
+            return function (type) {
+                this.type = new Type(type);
+                this.color = new Color("red");
+                this.getInfo = function() {
+                    return this.color + ' ' + this.type + ' apple';
+                }
+            }
+        }
+    );
