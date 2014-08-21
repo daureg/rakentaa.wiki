@@ -50,3 +50,5 @@ Unit testing: there are [many alternatives](http://fr.slideshare.net/andreykuche
 Code documentation: [Docco](http://jashkenas.github.io/docco/) produces nice output
 
 Helper JS libraries: Things like [Sugar](http://sugarjs.com/features), [Underscore](http://underscorejs.org/) [Lo-Dash](http://lodash.com/) and more http://microjs.com/ http://www.jsdb.io/
+
+Maps creation: [Tiled](https://github.com/bjorn/tiled) is offline with custom format and [MightyEditor](http://mightyfingers.com/) is online in Phaser format.
