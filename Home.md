@@ -11,5 +11,12 @@ See [the tools page](https://github.com/daureg/rakentaa/wiki/Tools) for more inf
 
 ## Installation
 [Node.js](https://nodejs.org/) is required to install the game and all its requirements.
+
 After checking out the git project, run the following command in the project folderin order to install all dependencies:
 `npm install`
+
+You can launch a server with the following:
+`node server.js`
+
+The application can then be accessed via the following URL:
+http://localhost:8080/views/
