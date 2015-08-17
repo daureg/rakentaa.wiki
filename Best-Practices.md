@@ -1,6 +1,6 @@
 ## File structure
 ### External libraries
-External libraries shall be put within the /lib folder and loaded directly within the main html page. Require.js should always be loaded last as it's basically launching the main script for the game.
+External libraries shall be added via bower using /bower.json. All library modules must be used with require.js. The configuration of those modules lays in /scripts/main.js
 
 ### Game files (JS or JSON)
 The game related files will be placed in the /script folder. 
