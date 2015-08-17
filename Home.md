@@ -18,7 +18,7 @@ After checking out the git project, run the following command in the project fol
 
 You can launch a server with the following:
 
-`node server.js`
+`npm start`
 
 The application can then be accessed via the following URL:
 http://localhost:8080/views/
