@@ -22,3 +22,7 @@ You can launch a server with the following:
 
 The application can then be accessed via the following URL:
 http://localhost:8080/views/
+
+Documentation can also be generated:
+
+`gulp jsdoc`
